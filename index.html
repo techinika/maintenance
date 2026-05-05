@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Techinika News - Under Maintenance</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Work Sans", sans-serif;
+        background: linear-gradient(135deg, #0f6dbe 0%, #0e68b5 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+      }
+
+      .container {
+        text-align: center;
+        padding: 40px;
+        max-width: 600px;
+      }
+
+      .logo {
+        font-size: 48px;
+        font-weight: bold;
+        color: #fff;
+        margin-bottom: 10px;
+        letter-spacing: 2px;
+      }
+
+      .tagline {
+        font-size: 14px;
+        color: #a0a0a0;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        margin-bottom: 60px;
+      }
+
+      .icon {
+        font-size: 80px;
+        margin-bottom: 30px;
+        animation: pulse 2s infinite;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.5;
+        }
+      }
+
+      h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        font-weight: 300;
+      }
+
+      p {
+        font-size: 18px;
+        line-height: 1.6;
+        color: #cccccc;
+        margin-bottom: 15px;
+      }
+
+      .message-box {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 30px;
+        margin: 40px 0;
+        backdrop-filter: blur(10px);
+      }
+
+      .loader {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        margin: 30px 0;
+      }
+
+      .loader span {
+        width: 10px;
+        height: 10px;
+        background: #0f6dbe;
+        border-radius: 50%;
+        animation: bounce 1.5s infinite ease-in-out;
+      }
+
+      .loader span:nth-child(1) {
+        animation-delay: 0s;
+      }
+      .loader span:nth-child(2) {
+        animation-delay: 0.2s;
+      }
+      .loader span:nth-child(3) {
+        animation-delay: 0.4s;
+      }
+
+      @keyframes bounce {
+        0%,
+        80%,
+        100% {
+          transform: scale(0.8);
+          opacity: 0.5;
+        }
+        40% {
+          transform: scale(1.2);
+          opacity: 1;
+        }
+      }
+
+      .footer {
+        margin-top: 40px;
+        font-size: 14px;
+        color: #c4bcbc;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">TECHINIKA</div>
+      <div class="tagline">News Platform</div>
+
+      <div class="icon">⚙️</div>
+
+      <h1>Under Maintenance</h1>
+
+      <div class="message-box">
+        <p>
+          We apologize for the inconvenience and thank you for your support.
+        </p>
+        <p>
+          We're currently performing scheduled maintenance to bring you a better
+          experience.
+        </p>
+      </div>
+
+      <div class="loader">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="footer">
+        &copy; 2026 Techinika News Platform. All rights reserved.
+      </div>
+    </div>
+  </body>
+</html>
